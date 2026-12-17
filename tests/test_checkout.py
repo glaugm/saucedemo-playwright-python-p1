@@ -16,7 +16,7 @@ def test_finalizar_compra_com_sucesso(page: Page):
 
     # 2. Fluxo de Checkout
     checkout_page.iniciar_checkout()
-    checkout_page.preencher_dados("Glaucia", "Messias", "04194260")
+    checkout_page.preencher_dados("Glaucia", "Yellow", "01010100")
     checkout_page.finalizar_compra()
 
     # 3. Validação final
